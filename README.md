@@ -1,8 +1,8 @@
 # MapaLocal
 
-**SEO local, Google Maps y visibilidad en IA para negocios locales de España.**
+**GEO y SEO local para negocios de toda España.**
 
-MapaLocal es una agencia de marketing digital con sede en Alicante. Ayudamos a negocios locales, profesionales y pymes a que los encuentren los clientes de su zona en Google, en Google Maps y en las respuestas de ChatGPT y de la IA de Google. La fundó en 2026 [Heorhii Lavrynenko](https://mapalocal.es/equipo/heorhii-lavrynenko/), especialista en SEO desde 2015.
+MapaLocal es una agencia de marketing digital que ayuda a negocios locales y pymes a aparecer en Google, en Maps y en las respuestas de ChatGPT o Gemini. Trabaja desde la Comunitat Valenciana y la fundó en 2026 [Heorhii Lavrynenko](https://mapalocal.es/equipo/heorhii-lavrynenko/), consultor de marketing y GEO local.
 
 ## Datos abiertos e investigaciones
 
@@ -19,14 +19,16 @@ Publicamos estudios propios con datos de Google Maps, búsquedas locales y fuent
 - [Días entre fechas](https://dias-entre-fechas.web.app/)
 - [Más herramientas para negocios](https://mapalocal.es/herramientas/)
 
-## Resultados documentados en nuestra propia web
+## Casos con datos
 
-- 120 clics orgánicos en 24 horas con un dominio nuevo, sin anuncios ni compra de enlaces
-- 816 clics y 89,4K impresiones en las diez primeras semanas
-- 98/100 en PageSpeed en móvil y escritorio con WordPress
+- [1 de cada 5 clics de Google ya llega desde su IA](https://mapalocal.es/casos-de-exito/geo-clics-ia-search-console-api/): medido con la API de Search Console, semana del 30/11 al 6/12/2026
+- [942 clics de Google en un domingo](https://mapalocal.es/casos-de-exito/temporada-navidad-busquedas-fin-de-semana/): 6/12/2026, sin anuncios
+- [WordPress con 98/100 en PageSpeed](https://mapalocal.es/casos-de-exito/mapalocal-wordpress-pagespeed-98/)
+- [Todos los casos](https://mapalocal.es/casos-de-exito/)
 
 ## Servicios
 
+- [GEO local: tu negocio en ChatGPT, Gemini y Google](https://mapalocal.es/agencia-ia/posicionamiento-ia-local/)
 - [SEO local](https://mapalocal.es/servicios/seo-local/) y [Google Business Profile](https://mapalocal.es/servicios/google-business-profile/)
 - [Posicionamiento en IA: ChatGPT, Gemini y AI Overviews](https://mapalocal.es/agencia-ia/posicionamiento-en-ia/)
 - [Posicionamiento SEO](https://mapalocal.es/servicios/posicionamiento-seo/)

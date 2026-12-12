@@ -11,6 +11,14 @@ Publicamos estudios propios con datos de Google Maps, búsquedas locales y fuent
 - [Todas las investigaciones de MapaLocal](https://mapalocal.es/investigaciones/)
 - [Glosario de SEO local y marketing digital](https://mapalocal.es/glosario/)
 
+## Herramientas gratuitas
+
+- [Contador de palabras y caracteres](https://contadordepalabras.pages.dev/)
+- [Números a letras](https://numeros-a-letras.github.io/)
+- [Calculadora de horas trabajadas](https://calculadora-de-horas-trabajadas.netlify.app/)
+- [Días entre fechas](https://dias-entre-fechas.web.app/)
+- [Más herramientas para negocios](https://mapalocal.es/herramientas/)
+
 ## Resultados documentados en nuestra propia web
 
 - 120 clics orgánicos en 24 horas con un dominio nuevo, sin anuncios ni compra de enlaces

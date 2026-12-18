@@ -11,6 +11,16 @@ Publicamos estudios propios con datos de Google Maps, búsquedas locales y fuent
 - [Todas las investigaciones de MapaLocal](https://mapalocal.es/investigaciones/)
 - [Glosario de SEO local y marketing digital](https://mapalocal.es/glosario/)
 
+## Herramientas SEO gratuitas
+
+- [Analizador SEO de MapaLocal](https://mapalocal.es/herramientas/analizador-seo/) · Revisa una URL pública y ordena las mejoras por prioridad.
+- [MapaLocal Link Inspector](https://mapalocal.es/herramientas/link-inspector/) · Inspecciona los enlaces de una página y sus atributos en Chrome.
+
+## Documentación técnica
+
+- [Auditoría SEO de una página de ejemplo](docs/analizador-seo.md) · Siete comprobaciones con el mismo texto visible. Compara el [HTML inicial](examples/seo-audit/index.html) con el [HTML corregido](examples/seo-audit/fixed.html).
+- [Cómo leer varios valores de `rel` en un enlace](docs/rel-enlaces.md) · Prueba en el navegador con `nofollow sponsored`.
+
 ## Herramientas gratuitas
 
 - [Contador de palabras y caracteres](https://contadordepalabras.pages.dev/)
